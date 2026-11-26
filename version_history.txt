@@ -1,0 +1,31 @@
+v2.5
+minor bugs fix
+adding country name, azimuth, distance to ft8/ cq list
+
+v2.4.2
+Dupe qso check on cw/ssb
+
+v2.4.1
+add swr protection. stop TX if swr passed 1:1.4
+compacting QSO log
+
+v2.4
+FT4 mode added
+
+v2.3
+FT8 mode added
+
+v2.2
+minor changes
+
+v2.1
+Rotator control added. Alfa speed RAK rotator
+
+v2.0
+VFO knob added
+
+v1.9
+performance changed
+
+v1.0
+first commit
