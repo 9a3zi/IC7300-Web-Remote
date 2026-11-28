@@ -1,0 +1,22 @@
+{
+  "IC-7300": [
+    {
+      "name": "Microphone (3- USB Audio CODEC ",
+      "host": "MME"
+    },
+    {
+      "name": "Speakers (3- USB Audio CODEC )",
+      "host": "MME"
+    }
+  ],
+  "FT-991A": [
+    {
+      "name": "Microphone (8- USB Audio CODEC ",
+      "host": "MME"
+    },
+    {
+      "name": "Speakers (8- USB Audio CODEC )",
+      "host": "Windows DirectSound"
+    }
+  ]
+}
