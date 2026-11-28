@@ -1,3 +1,9 @@
+v3.0_beta
+added Yaesu FT991A remote
+added ALC bar to IC7300 GUI
+added port settings, audio settings
+added chose IC7300/FT991A 
+
 v2.5
 minor bugs fix
 adding country name, azimuth, distance to ft8/ cq list
