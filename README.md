@@ -72,6 +72,8 @@ Open these pages in a browser:
 | Main radio control | `http://localhost:8080/` |
 | CW console | `http://localhost:8080/cw` |
 | QSO log | `http://localhost:8080/log` |
+| FT8 console | `http://localhost:8080/ft8` |
+| FT4 console | `http://localhost:8080/ft4` |
 
 ### Optional audio
 
