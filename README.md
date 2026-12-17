@@ -1,6 +1,6 @@
 # IC-7300 Web Remote
 
-**Browser-based remote control, live spectrum/waterfall, CW console, and ADIF QSO logging for the Icom IC-7300.**
+**Browser-based remote control, live spectrum/waterfall, CW console, and ADIF QSO logging for the Icom IC-7300 and Yaesu FT-991A**
 ### Main Web Interface
 ![IC-7300 Web Control](images/main.png)
 
