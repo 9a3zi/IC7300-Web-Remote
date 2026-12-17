@@ -19,6 +19,8 @@ Developed by **9A3ZI**. The application is a single Python server with an embedd
 - PTT control, CW text transmission, CW stop and a separate CW console with editable macros.
 - SSB operating mode
 - QSO entry and ADIF logging with callsign, sent/received RST, name and QTH.
+  ![LOG](images/log_v3.png)
+
 - Search, edit and delete QSO records in the web log; backups are created before edits/deletions.
 - Log dates shown as **DD/MM/YYYY** in the table, while ADIF stores the standard **YYYYMMDD** value.
 - Links between the main control page, CW console and log page.
