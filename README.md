@@ -24,7 +24,7 @@ Developed by **9A3ZI**. The application is a single Python server with an embedd
 - Search, edit and delete QSO records in the web log; backups are created before edits/deletions.
 - Log dates shown as **DD/MM/YYYY** in the table, while ADIF stores the standard **YYYYMMDD** value.
 - Links between the main control page, CW console and log page.
-- Can make QSO with FT8 and FT4 mode
+- Can make QSO with FT8 and FT4 mode, Auto CQ can automatically establish QSOs
   ![FT8](images/ft8_v3.png)
 
 
