@@ -87,6 +87,8 @@ Start with selected audio device names or indices:
 
 ```powershell
 py ICweb.py --port COM3 --password "CHANGE_ME" --audio-in "USB Audio CODEC" --audio-out "USB Audio CODEC"
+or simple: py ICweb.py
+If the audio is too quiet, you can simply increase the volume by adding a gain option—for example: py ICweb.py --15 
 ```
 
 You can adjust received audio gain with `--gain 3.0` (default). Device names must match your Windows audio configuration.
